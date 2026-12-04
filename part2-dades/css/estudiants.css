@@ -1,0 +1,30 @@
+/*
+  Estils propis per als resultats dels exercicis.
+*/
+
+#resultats {
+  font-size: 20px;
+  color: #1b7a5a;
+  font-weight: bold;
+}
+
+#resultats ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+#resultats li {
+  padding: 4px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+#resultats select {
+  padding: 5px;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+#resultats p {
+  background-color: #eef6f3;
+  padding: 10px;
+}

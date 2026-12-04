@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulari Smart City</title>
+  <link rel="stylesheet" href="css/estils.css">
+</head>
+<body>
+  <h1>Registre Smart City</h1>
+  <p>Omple el formulari per rebre notícies sobre les ciutats intel·ligents.</p>
+
+  <form name="formulari">
+    <label for="nom">Nom i cognoms</label>
+    <input type="text" id="nom" name="nom">
+    <p class="error" id="errorNom"></p>
+
+    <label for="edat">Rang d'edat</label>
+    <select id="edat" name="edat">
+      <option value="0">Selecciona una opció</option>
+      <option value="0-17">0-17</option>
+      <option value="18-25">18-25</option>
+      <option value="26-40">26-40</option>
+      <option value="41-55">41-55</option>
+      <option value="56-65">56-65</option>
+      <option value="mes65">Més de 65</option>
+    </select>
+    <p class="error" id="errorEdat"></p>
+
+    <label for="cp">Codi postal</label>
+    <input type="text" id="cp" name="cp">
+    <p class="error" id="errorCp"></p>
+
+    <label for="email">Correu electrònic</label>
+    <input type="text" id="email" name="email">
+    <p class="error" id="errorEmail"></p>
+
+    <label for="pass">Contrasenya</label>
+    <input type="password" id="pass" name="pass">
+    <input type="button" id="veurePass" value="Mostrar">
+    <p class="error" id="errorPass"></p>
+
+    <label for="pass2">Repeteix la contrasenya</label>
+    <input type="password" id="pass2" name="pass2">
+    <input type="button" id="veurePass2" value="Mostrar">
+    <p class="error" id="errorPass2"></p>
+
+    <input type="checkbox" id="privacitat" name="privacitat">
+    <label for="privacitat" class="check">Accepto la política de privacitat</label>
+    <p class="error" id="errorPrivacitat"></p>
+
+    <input type="button" id="esborrar" value="Esborrar">
+    <input type="button" id="enviar" value="Enviar">
+  </form>
+
+  <div id="resum"></div>
+
+  <!-- L'script va al final perquè el DOM ja estigui carregat -->
+  <script src="js/formulari.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+part2-dades/dades/*.csv
+part2-dades/solucio-professorat/
+*.csv
+.DS_Store
