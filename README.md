@@ -7,7 +7,7 @@ Projecte final de PAI (Programació d'Aplicacions a Internet) · UAB · 2026-202
 - Moncef Boumadian (1797998)
 - Alex López Gonzalez (1789423)
 
-**Web WordPress.com:** https://POSAR-AQUI-LA-URL.wordpress.com
+**Web WordPress.com:** https://smartcities2026.wordpress.com/
 
 ## Estructura del repositori
 
@@ -22,10 +22,10 @@ part4-web/         Part 4: web feta amb HTML, CSS i JavaScript
 
 No cal instal·lar res. Només cal obrir l'`index.html` de cada carpeta amb el navegador.
 
-A la part 2 s'ha de seleccionar el CSV de 2025 descarregat d'Open Data BCN
+A la part 2 s'ha de seleccionar el CSV de 2025
 (no està al repositori).
 
-## Estat del lliurament 2
+## Lliurament 2
 
 ### Part 1 · Formulari
 Funciona:
@@ -45,10 +45,6 @@ Pendent:
 - Comprovar que el nom no tingui números.
 
 ### Part 2 · Dades obertes
-Origen del codi: els fitxers `index.html`, `js/script.js` i `css/style.css` són del
-repositori del professor (https://github.com/MarcEsteve/projecte-final-pai) i no s'han modificat.
-Nosaltres treballem a `js/estudiants.js` i `css/estudiants.css`.
-
 Funciona:
 - Càrrega del CSV de 2025.
 - Exercici 2.1: total d'accidents.
@@ -57,17 +53,7 @@ Funciona:
 - Exercici 2.4: selector de districte amb eventListener que mostra el total del districte triat.
 - Exercici 2.5: cinc regles CSS pròpies a `css/estudiants.css`.
 
-Pendent:
-- Millorar la presentació dels resultats.
 
 ### Part 3 · WordPress.com
 Veure `part3-wordpress/README.md`.
 
-### Part 4 · Web HTML/CSS/JS
-Funciona:
-- Tres pàgines (Inici, Tecnologies, Reptes) amb menú de navegació.
-- CSS propi i adaptació bàsica a mòbil (el menú es posa en vertical).
-
-Pendent:
-- Funcionalitat interactiva amb JavaScript (preguntes freqüents desplegables).
-- Afegir imatges i una pàgina de contacte.
